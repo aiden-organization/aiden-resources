@@ -44,6 +44,7 @@
 | [26.10.17] 클로드 신기능 motion으로 자료화면 만들기 | 클로드 | [바로가기 →](guides/motion.md) |
 | [26.10.31] Ego Lite로 반복되는 브라우저 업무 맡기기 | Ego Lite · 클로드 코드 | [바로가기 →](guides/egolite.md) |
 | [26.12.05] 새로워진 클로드 2.0 기능 가이드 | 클로드 데스크톱 앱 | [바로가기 →](https://claude.ai/artifact/5jyTQidHyUbaKHAkXrCBF8) |
+| [26.12.26] 새로워진 클로드 프로젝트 2.0 따라 하기 | 클로드 프로젝트 | [바로가기 →](https://claude.ai/artifact/77jxcszfb2coS66DpGUCNd) |
 <!-- 새 영상이 올라오면 위 표에 한 줄씩 추가하세요.
 | 영상 주제 | 사용 도구 | [바로가기 →](guides/파일명.md) |
 -->
